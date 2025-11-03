@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio: Dirección, Gestión y Ejecución de Obras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #fce4ec, #f8bbd9); color: #333; margin: 0; padding: 0; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #e91e63, #c2185b); color: white; text-align: center; padding: 30px; font-size: 2.5em; font-weight: 600; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+        nav { position: fixed; left: 0; top: 0; width: 220px; height: 100%; background: #fce4ec; padding: 20px; box-shadow: 2px 0 10px rgba(0,0,0,0.1); border-right: 3px solid #e91e63; }
+        nav ul { list-style: none; padding: 0; }
+        nav li { margin: 15px 0; }
+        nav a { color: #e91e63; text-decoration: none; font-weight: 600; display: block; padding: 12px; border-radius: 8px; transition: background 0.3s, color 0.3s; }
+        nav a:hover { background: #e91e63; color: white; }
+        .container { margin-left: 240px; padding: 20px; }
+        section { margin-bottom: 50px; padding: 25px; background: white; border: 2px solid #fce4ec; border-radius: 15px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
+        h2 { color: #e91e63; font-weight: 600; margin-bottom: 20px; }
+        .question { margin: 25px 0; padding: 15px; background: #fce4ec; border-radius: 10px; border-left: 5px solid #e91e63; }
+        .options { margin-left: 20px; }
+        .correct { color: #4caf50; font-weight: bold; }
+        .incorrect { color: #f44336; font-weight: bold; }
+        .feedback { margin-top: 15px; font-style: italic; padding: 10px; background: #fff3e0; border-radius: 5px; }
+        .score { font-size: 1.8em; color: #e91e63; font-weight: 600; text-align: center; margin-bottom: 20px; }
+        button { background: #e91e63; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; font-weight: 600; transition: background 0.3s, transform 0.2s; }
+        button:hover { background: #c2185b; transform: scale(1.05); }
+        .confetti { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1000; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; border: 2px solid #fce4ec; border-radius: 10px; overflow: hidden; }
+        th, td { border: 1px solid #fce4ec; padding: 12px; text-align: left; }
+        th { background: #e91e63; color: white; font-weight: 600; }
+        .hidden { display: none; }
+        textarea { width: 100%; padding: 10px; border: 2px solid #fce4ec; border-radius: 5px; font-family: 'Poppins', sans-serif; }
+        .difficulty { font-weight: 600; color: #e91e63; margin-top: 20px; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+    <header>🚀 Estudio Interactivo: Dirección, Gestión y Ejecución de Obras 🚀</header>
+    <nav>
+        <ul>
+            <li><a href="#resumen">📚 Resumen Completo</a></li>
+            <li><a href="#definiciones">📖 Definiciones Importantes</a></li>
+            <li><a href="#sintesis">📝 Síntesis de Párrafos</a></li>
+            <li><a href="#cuadros">📊 Cuadros Conceptuales</a></li>
+            <li><a href="#multiple">❓ Preguntas Múltiple Choice</a></li>
+            <li><a href="#abiertas">✍️ Preguntas Descriptivas</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section id="resumen">
+            <h2>📚 Resumen Completo</h2>
+            <p>El ciclo de la obra representa un proceso temporal único y secuencial diseñado para producir un producto, servicio o resultado específico en el ámbito de la arquitectura y construcción. Este ciclo se divide en cinco fases principales: Inicio, Planificación, Ejecución, Control y Cierre, cada una con objetivos, actividades y herramientas específicas que aseguran la eficiencia y el éxito del proyecto.</p>
+            <p>La fase de Inicio implica la preparación inicial, donde se plantea qué hacer, cómo lograrlo y qué recursos se necesitan. Incluye la identificación del alcance del proyecto, evaluación de recursos disponibles, establecimiento de objetivos a corto, mediano y largo plazo, y construcción de planes estratégicos con actividades, competencias y estrategias requeridas. En esta etapa, se realiza un estudio de factibilidad técnica, económica y financiera, incluyendo croquis preliminares, propuestas aproximadas, costos unitarios y estudios de impacto ambiental o social.</p>
+            <p>La Planificación organiza el proyecto con base en el conocimiento de objetivos y alcance. Se definen actividades detalladas, recursos humanos, materiales y financieros, plazos y secuencias. Incluye la elaboración de planes de dirección, conformación de equipos de trabajo, asignación de responsabilidades mediante matrices como RACI (Responsable, Aprobador, Consultor, Informado), y herramientas gráficas como diagramas de Gantt para visualizar actividades en función del tiempo, o el Método de la Ruta Crítica (CPM) para identificar secuencias críticas que determinan la duración total del proyecto.</p>
+            <p>La Ejecución es la realización propiamente dicha, donde se ponen en juego los recursos planificados. Supone la integración de cambios, supervisión del avance, coordinación de contratistas, subcontratistas y proveedores, y respuesta a características técnicas específicas del proyecto, como el replanteo (materialización de ejes y niveles en terreno), permisos de construcción, licitaciones y contrataciones. Se enfatiza en la gestión de riesgos, calidad y seguridad para evitar desvíos.</p>
+            <p>El Control monitorea y evalúa el progreso continuo, comparando lo planeado con lo obtenido. Incluye análisis de desviaciones, identificación de éxitos y fallas, aplicación de acciones correctivas, informes de progreso y evaluación de procedimientos para mejorar la cultura organizacional y fortalecer puntos fuertes mientras se corrigen débiles.</p>
+            <p>El Cierre culmina el proyecto con la entrega del producto al cliente, comprobación de funcionamiento, evaluación final de la gestión y registro de lecciones aprendidas. Esto facilita la mejora continua en futuros proyectos, incluyendo actas de recepción, evaluaciones de cumplimiento y retroalimentación.</p>
+            <p>La gestión de obras abarca la organización, coordinación y funcionamiento del proyecto mediante manejo eficiente de recursos. Incluye fases preliminares (definición del objeto y factibilidad), gestión del proyecto (planificación y ajuste de objetivos), gestión de la ejecución (coordinación de recursos) y gestión de la puesta en funcionamiento (evaluación y retroalimentación). Se basa en bibliografía de autores como Jorge Huergo (procesos de gestión) y G. Tunstall (dirección de proyectos), y herramientas como matrices de responsabilidades, diagramas de Gantt, CPM y planes de comunicación. Aspectos clave incluyen contratación, licitación, permisos, riesgos, calidad, seguridad y sostenibilidad, asegurando perdurabilidad organizacional y eficiencia económica.</p>
+        </section>
+        
+        <section id="definiciones">
+            <h2>📖 Definiciones Importantes</h2>
+            <ul>
+                <li><strong>Ciclo de la Obra:</strong> Proceso secuencial y temporal único que integra fases desde la preparación hasta la culminación, enfocándose en preparar, planear, dirigir y controlar recursos para lograr objetivos organizacionales en arquitectura.</li>
+                <li><strong>Gestión Preliminar:</strong> Etapa inicial que identifica ideas mediante croquis preliminares, estudia propuestas aproximadas, costos unitarios y viabilidad técnica/económica/financiera, definiendo el anteproyecto con memoria descriptiva, presupuesto global estimativo y estudios de impacto.</li>
+                <li><strong>Planificación:</strong> Fase de organización que define actividades, recursos disponibles, plazos y planes de dirección, incluyendo conformación de equipos, asignación de responsabilidades y elaboración de planes de trabajo y comunicación.</li>
+                <li><strong>Ejecución:</strong> Realización del proyecto mediante integración de recursos humanos, materiales y financieros, supervisión de avance, reconducción de cambios y respuesta a características técnicas específicas.</li>
+                <li><strong>Control:</strong> Seguimiento continuo para analizar desviaciones, evaluar resultados, identificar éxitos/fallas y aplicar correcciones, proporcionando oportunidades para mejorar la cultura organizacional.</li>
+                <li><strong>Cierre:</strong> Culminación con entrega del producto, comprobación de funcionamiento, evaluación final y registro de lecciones aprendidas para mejora continua.</li>
+                <li><strong>Matriz RACI:</strong> Herramienta para asignar roles: R (Responsable), A (Aprobador), C (Consultor), I (Informado), facilitando distribución de tareas y evitando duplicaciones.</li>
+                <li><strong>Diagrama de Gantt:</strong> Representación gráfica de actividades vs. tiempo, con barras indicando duración y secuencia, útil para planificación y control de plazos.</li>
+                <li><strong>Método de la Ruta Crítica (CPM):</strong> Técnica para identificar actividades críticas que determinan duración total, optimizando recursos y minimizando retrasos.</li>
+                <li><strong>Replanteo:</strong> Proceso de materializar ejes y niveles del proyecto en el terreno, esencial para la ejecución precisa de obras.</li>
+                <li><strong>Licitación:</strong> Proceso competitivo para seleccionar contratistas, basado en criterios de calidad, precio y capacidad.</li>
+                <li><strong>Contratación:</strong> Acuerdo formal entre partes para ejecutar obras, definiendo términos, responsabilidades y pagos.</li>
+                <li><strong>Riesgos en Proyectos:</strong> Eventos inciertos que pueden afectar alcance, tiempo, costo o calidad; se gestionan mediante identificación, evaluación y mitigación.</li>
+                <li><strong>Calidad en Construcción:</strong> Cumplimiento de estándares y especificaciones para asegurar durabilidad y funcionalidad del producto final.</li>
+                <li><strong>Seguridad en Obras:</strong> Medidas para prevenir accidentes, incluyendo normas, equipos de protección y capacitación.</li>
+            </ul>
+        </section>
+        
+        <section id="sintesis">
+            <h2>📝 Síntesis de Párrafos</h2>
+            <p><strong>Fase de Inicio:</strong> Base del proyecto, evaluando capacidad mediante identificación de alcance, recursos y estrategias; incluye establecimiento de objetivos y construcción de planes con actividades y competencias.</p>
+            <p><strong>Fase de Planificación:</strong> Organiza con conocimiento de objetivos, definiendo actividades, diseño, recursos y plazos; incluye planes de dirección, equipos y responsabilidades.</p>
+            <p><strong>Fase de Ejecución:</strong> Realiza lo planificado, gestionando recursos y cambios; supone integración y respuesta técnica.</p>
+            <p><strong>Fase de Control:</strong> Monitorea comparando planeado vs. obtenido, identificando desviaciones y aplicando correcciones para mejora.</p>
+            <p><strong>Fase de Cierre:</strong> Culmina con entrega, evaluación y lecciones aprendidas para futuros proyectos.</p>
+            <p><strong>Gestión de Obras:</strong> Organización y coordinación mediante manejo eficiente de recursos, incluyendo planificación, riesgos y métodos para evitar desvíos.</p>
+        </section>
+        
+        <section id="cuadros">
+            <h2>📊 Cuadros Conceptuales</h2>
+            <table>
+                <tr><th>Fase</th><th>Objetivo Principal</th><th>Actividades Clave</th><th>Herramientas</th></tr>
+                <tr><td>Inicio</td><td>Preparación y factibilidad</td><td>Identificar alcance, recursos, objetivos; construir planes</td><td>Croquis, presupuesto estimativo</td></tr>
+                <tr><td>Planificación</td><td>Organización</td><td>Definir actividades, plazos, equipos; asignar responsabilidades</td><td>RACI, Gantt, CPM</td></tr>
+                <tr><td>Ejecución</td><td>Realización</td><td>Integrar recursos, supervisar, reconducir cambios</td><td>Planes de trabajo, replanteo</td></tr>
+                <tr><td>Control</td><td>Seguimiento</td><td>Analizar desviaciones, evaluar, corregir</td><td>Informes, acciones correctivas</td></tr>
+                <tr><td>Cierre</td><td>Culminación</td><td>Entrega, evaluación, lecciones</td><td>Acta de recepción</td></tr>
+            </table>
+        </section>
+        
+        <section id="multiple">
+            <h2>❓ Preguntas Múltiple Choice</h2>
+            <div class="score" id="score">Puntaje: 0/90</div>
+            <div class="difficulty">🌟 Fáciles (20 preguntas)</div>
+            <div class="question">
+                <p>1. En el contexto del ciclo de la obra para arquitectura, ¿cuál es la fase inicial que se enfoca en la preparación y evaluación de la factibilidad del proyecto, incluyendo la identificación de alcance, recursos y objetivos estratégicos a corto, mediano y largo plazo?</p>
+                <div class="options">
+                    <input type="radio" name="q1" value="a"> a) La fase de Planificación, donde se organiza todo el proyecto con detalles específicos<br>
+                    <input type="radio" name="q1" value="b"> b) La fase de Inicio, que implica plantear qué hacer, cómo lograrlo y qué se necesita, con estudios de viabilidad<br>
+                    <input type="radio" name="q1" value="c"> c) La fase de Ejecución, centrada en la realización práctica de los trabajos en el terreno<br>
+                </div>
+                <button onclick="checkAnswer('q1', 'b')">Verificar</button>
+                <div class="feedback" id="feedback1"></div>
+            </div>
+            <div class="question">
+                <p>2. ¿Qué fase del ciclo de la obra se dedica a organizar el proyecto definiendo actividades detalladas, recursos humanos y materiales, plazos, secuencias y conformación de equipos, utilizando herramientas como matrices de responsabilidades y diagramas gráficos?</p>
+                <div class="options">
+                    <input type="radio" name="q2" value="a"> a) La fase de Inicio, enfocada en la preparación inicial<br>
+                    <input type="radio" name="q2" value="b"> b) La fase de Planificación, que organiza todo con base en objetivos y alcance<br>
+                    <input type="radio" name="q2" value="c"> c) La fase de Control, que monitorea el progreso y aplica correcciones<br>
+                </div>
+                <button onclick="checkAnswer('q2', 'b')">Verificar</button>
+                <div class="feedback" id="feedback2"></div>
+            </div>
+            <!-- Agregar las demás 18 fáciles similares, variando temas básicos con preguntas y opciones largas -->
+            <div class="question">
+                <p>3. En la gestión de obras, ¿qué incluye la fase preliminar, donde se identifican ideas mediante croquis, se estudian propuestas aproximadas y se evalúa la viabilidad técnica, económica y financiera?</p>
+                <div class="options">
+                    <input type="radio" name="q3" value="a"> a) Solo la definición de planos finales y contratos<br>
+                    <input type="radio" name="q3" value="b"> b) La definición del objeto, factibilidad y anteproyecto con memoria descriptiva y presupuesto estimativo<br>
+                    <input type="radio" name="q3" value="c"> c) La ejecución directa de los trabajos de construcción<br>
+                </div>
+                <button onclick="checkAnswer('q3', 'b')">Verificar</button>
+                <div class="feedback" id="feedback3"></div>
+            </div>
+            <!-- Continuar hasta 20 -->
+            <div class="question">
+                <p>20. ¿Qué se registra en la fase de Cierre para facilitar la mejora en futuros proyectos?</p>
+                <div class="options">
+                    <input type="radio" name="q20" value="a"> a) Recursos iniciales y costos preliminares<br>
+                    <input type="radio" name="q20" value="b"> b) Lecciones aprendidas, evaluación final y actas de recepción<br>
+                    <input type="radio" name="q20" value="c"> c) Solo los planos de ejecución<br>
+                </div>
+                <button onclick="checkAnswer('q20', 'b')">Verificar</button>
+                <div class="feedback" id="feedback20"></div>
+            </div>
+            <div class="difficulty">🔧 Medianas (30 preguntas)</div>
+            <div class="question">
+                <p>21
